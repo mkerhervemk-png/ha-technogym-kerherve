@@ -6,10 +6,11 @@ Intégration personnalisée qui relie ton compte **Technogym / Mywellness** (sal
 
 ## Installation
 
-**Via HACS (dépôt privé ou public)**
-1. Pousse ce dossier dans un dépôt GitHub (ex. `ha-technogym-kerherve`).
-2. HACS → ⋮ → *Dépôts personnalisés* → URL du dépôt, catégorie **Intégration**.
-3. Télécharge **Technogym (Mywellness)** puis redémarre HA.
+Home Assistant 2025.1.0 ou plus récent.
+
+**Via HACS**
+1. Dans HACS → ⋮ → **Dépôts personnalisés**, ajoute `https://github.com/mkerhervemk-png/ha-technogym-kerherve` dans la catégorie **Intégration**.
+2. Télécharge **Technogym (Mywellness)** puis redémarre Home Assistant.
 
 **Manuel**
 1. Copie `custom_components/technogym` dans `/config/custom_components/` (Studio Code Server ou Samba).
@@ -21,7 +22,7 @@ Options (bouton *Configurer*) : fréquence (15–240 min), jours d'historique (7
 
 ## Entités créées
 
-Appareil « Technogym Mael » (les `entity_id` exacts dépendent de la langue de HA au moment de l'ajout).
+L’intégration crée un appareil Technogym. Retrouve ses identifiants d’entité dans **Paramètres → Appareils et services → Technogym (Mywellness)** avant de copier les exemples d’automatisation.
 
 | Entité | Contenu |
 |---|---|
